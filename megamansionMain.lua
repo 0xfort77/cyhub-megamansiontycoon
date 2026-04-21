@@ -1,6 +1,6 @@
 if game.PlaceId == 8328351891 then
 
-    local _Version = "Cyan Mega v1.11"
+    local _Version = "Cyan Mega v1.12"
 
     local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 
@@ -273,6 +273,35 @@ if game.PlaceId == 8328351891 then
             charr.Humanoid.JumpHeight = Value
             charr.Humanoid.JumpPower = Value
 
+        end,
+    })
+
+    local windowKB = PlayerTab:CreateKeybind({
+        Name = "Window Visibile On/Off",
+        CurrentKeybind = "K",
+        HoldToInteract = false,
+        Flag = "Keybind1", -- A flag is the identifier for the configuration file. Make sure every element has a different flag if you're using configuration saving to ensure no overlaps
+        Callback = function(Keybind)
+            if Rayfield:IsVisible(true) then
+                Rayfield:SetVisibility(false)
+            else
+                Rayfield:SetVisibility(true)
+            end
+        -- The function that takes place when the keybind is pressed
+        -- The variable (Keybind) is a boolean for whether the keybind is being held or not (HoldToInteract needs to be true)
+        end,
+    })
+
+    local themesDropdown = PlayerTab:CreateDropdown({
+        Name = "Select Theme",
+        Options = {"Default", "Amethyst", "Bloom", "DarkBlue", "Green", "Light", "Ocean", "Serenity"},
+        CurrentOption = {"DarkBlue"},
+        MultipleOptions = false,
+        Flag = "Dropdown1", -- A flag is the identifier for the configuration file; make sure every element has a different flag if you're using configuration saving to ensure no overlaps
+        Callback = function(Options)
+            Window.ModifyTheme(Options[1])
+        -- The function that takes place when the selected option is changed
+        -- The variable (Options) is a table of strings for the current selected options
         end,
     })
 
