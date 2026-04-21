@@ -7,7 +7,7 @@ if game.PlaceId == 8328351891 then
 
     local Window = Rayfield:CreateWindow({
        Name = _Version,
-       Icon = "house", -- Icon in Topbar. Can use Lucide Icons (string) or Roblox Image (number). 0 to use no icon (default).
+       Icon = 0, -- Icon in Topbar. Can use Lucide Icons (string) or Roblox Image (number). 0 to use no icon (default).
        LoadingTitle = _Version,
        LoadingSubtitle = "by 4NTHOcyan",
        ShowText = "Rayfield", -- for mobile users to unhide Rayfield, change if you'd like
