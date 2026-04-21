@@ -1,13 +1,13 @@
 if game.PlaceId == 8328351891 then
 
-    local _Version = "Cyan Mega v1"
+    local _Version = "Cyan Mega v1.11"
 
     local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 
 
     local Window = Rayfield:CreateWindow({
        Name = _Version,
-       Icon = 0, -- Icon in Topbar. Can use Lucide Icons (string) or Roblox Image (number). 0 to use no icon (default).
+       Icon = "house", -- Icon in Topbar. Can use Lucide Icons (string) or Roblox Image (number). 0 to use no icon (default).
        LoadingTitle = _Version,
        LoadingSubtitle = "by 4NTHOcyan",
        ShowText = "Rayfield", -- for mobile users to unhide Rayfield, change if you'd like
@@ -16,7 +16,7 @@ if game.PlaceId == 8328351891 then
        ToggleUIKeybind = "K", -- The keybind to toggle the UI visibility (string like "K" or Enum.KeyCode)
 
        DisableRayfieldPrompts = true,
-       DisableBuildWarnings = false, -- Prevents Rayfield from emitting warnings when the script has a version mismatch with the interface.
+       DisableBuildWarnings = true, -- Prevents Rayfield from emitting warnings when the script has a version mismatch with the interface.
 
        ConfigurationSaving = {
           Enabled = false,
@@ -26,7 +26,7 @@ if game.PlaceId == 8328351891 then
 
        Discord = {
           Enabled = false, -- Prompt the user to join your Discord server if their executor supports it
-          Invite = "noinvitelink", -- The Discord invite code, do not include Discord.gg/. E.g. Discord.gg/ ABCD would be ABCD
+          Invite = "cWhpEDYPUB", -- The Discord invite code, do not include Discord.gg/. E.g. Discord.gg/ ABCD would be ABCD
           RememberJoins = true -- Set this to false to make them join the Discord every time they load it up
        },
 
@@ -131,13 +131,13 @@ if game.PlaceId == 8328351891 then
     })
 
 
-    local PlayerTab = Window:CreateTab("Player", 4483362458)
-    local TeleTab = Window:CreateTab("Teleport", 4483362458)
-    local MansionTab = Window:CreateTab("Mansion", 4483362458)
-    local BeachTab = Window:CreateTab("Beach House", 4483362458)
+    local PlayerTab = Window:CreateTab("Player", "user")
+    local TeleTab = Window:CreateTab("Teleport", "grip")
+    local MansionTab = Window:CreateTab("Mansion", "warehouse")
+    local BeachTab = Window:CreateTab("Beach House", "waves")
     local PentTab = Window:CreateTab("Penthouse", 4483362458)
-    local TropicalTab = Window:CreateTab("Tropical House", 4483362458)
-    local YachtTab = Window:CreateTab("Yacht", 4483362458)
+    local TropicalTab = Window:CreateTab("Tropical House", "shell")
+    local YachtTab = Window:CreateTab("Yacht", "sailboat")
 
 
     --// Mansion Tab Create
